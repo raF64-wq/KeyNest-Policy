@@ -1,0 +1,398 @@
+/* ==============================
+   KEYNEST — PRIVACY PAGE
+   Clean, elegant & human-made
+============================== */
+
+:root {
+  --blue: #2868dc;
+  --blue-dark: #174cae;
+  --blue-light: #edf4ff;
+  --text: #202b3c;
+  --muted: #718096;
+  --border: #e7edf5;
+  --white: #ffffff;
+  --background: #f7f9fc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* NAVBAR */
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.94);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: white;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.nav-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* MAIN */
+
+main {
+  max-width: 1160px;
+  margin: auto;
+  padding: 75px 30px 100px;
+}
+
+/* HERO */
+
+.hero {
+  max-width: 720px;
+  margin-bottom: 45px;
+  animation: appear .7s ease both;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.4px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 780;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero > p {
+  max-width: 590px;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.hero small {
+  color: #96a1b1;
+  font-size: 12px;
+}
+
+/* NOTICE */
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  border-radius: 13px;
+  padding: 23px 25px;
+  margin-bottom: 55px;
+  box-shadow: 0 5px 20px rgba(28, 54, 91, .035);
+}
+
+.notice-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: var(--blue-light);
+  border-radius: 11px;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.notice h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.notice p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* CONTENT LAYOUT */
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 65px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: sticky;
+  top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 20px 15px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+
+.sidebar strong {
+  color: #9aa5b5;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  margin: 0 0 12px 9px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #68778b;
+  font-size: 12px;
+  padding: 9px 10px;
+  border-radius: 7px;
+  transition: .2s ease;
+}
+
+.sidebar a:hover {
+  background: var(--blue-light);
+  color: var(--blue);
+  padding-left: 14px;
+}
+
+/* ARTICLE */
+
+.content {
+  min-width: 0;
+}
+
+.content section {
+  padding: 0 0 42px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 35px;
+  animation: appear .6s ease both;
+}
+
+.number {
+  display: inline-block;
+  color: var(--blue);
+  background: var(--blue-light);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  margin-bottom: 13px;
+}
+
+.content h2 {
+  font-size: 23px;
+  letter-spacing: -.6px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #69778a;
+  font-size: 14px;
+  margin-bottom: 13px;
+}
+
+.content ul {
+  padding-left: 22px;
+  margin: 15px 0;
+}
+
+.content li {
+  color: #69778a;
+  font-size: 14px;
+  padding: 4px 0;
+}
+
+.content li::marker {
+  color: var(--blue);
+}
+
+/* INFO */
+
+.info {
+  background: var(--blue-light);
+  color: #315a9d;
+  border-radius: 10px;
+  padding: 17px 20px;
+  font-size: 13px;
+  margin-top: 20px;
+  border: 1px solid #dce9ff;
+}
+
+/* SIGNATURE */
+
+.signature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 25px 0 5px;
+}
+
+.signature .logo {
+  width: 46px;
+  height: 46px;
+}
+
+.signature strong {
+  font-size: 16px;
+}
+
+.signature p {
+  font-size: 12px;
+  margin: 2px 0 0;
+}
+
+/* FOOTER */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: white;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+/* ANIMATIONS */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .navbar {
+    padding: 0 20px;
+    height: 68px;
+  }
+
+  main {
+    padding: 55px 20px 70px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .sidebar a {
+    padding: 8px 10px;
+  }
+
+  footer {
+    padding: 22px 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* LOGO OFFICIEL KEYNEST */
+
+.logo {
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  background-image: url("https://i.imgur.com/dFUotpb.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  border-radius: 12px;
+  font-size: 0;
+  color: transparent;
+  box-shadow: 0 3px 12px rgba(40, 104, 220, 0.12);
+  transition: transform .25s ease;
+}
+
+.brand:hover .logo {
+  transform: translateY(-2px);
+}
+
+.signature .logo {
+  width: 48px;
+  height: 48px;
+}
